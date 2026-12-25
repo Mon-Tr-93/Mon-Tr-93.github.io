@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Menu and Orders | Bakery and Pastries</title>
+
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo"><img src="images/logo.svg" alt="Bakery and Pastries logo" width="40" height="40"><span>Bakery &amp; Pastries</span></a>
+
+            <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html" aria-current="page">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <!-- Main Section -->
+    <main>
+
+        <section class="products">
+
+            <h1>Our Menu and Prices</h1>
+            <p>Choose your favourite item and press Order.</p>
+
+            <div class="product-container">
+
+                <article class="product-card">
+                    <img src="images/cake.jpg" alt="Chocolate Cake" width="640" height="640" loading="lazy">
+                    <h3>Chocolate Cake</h3>
+                    <p>Rich chocolate cake slice with ganache.</p>
+                    <p class="price">8,000 IQD</p>
+                    <button type="button" class="hero-button order-button" data-item="Chocolate Cake">Order<span class="sr-only"> Chocolate Cake</span></button>
+                </article>
+
+                <article class="product-card">
+                    <img src="images/croissant.jpg" alt="Chocolate Croissant" width="736" height="736" loading="lazy">
+                    <h3>Chocolate Croissant</h3>
+                    <p>Buttery croissant with chocolate filling.</p>
+                    <p class="price">3,000 IQD</p>
+                    <button type="button" class="hero-button order-button" data-item="Chocolate Croissant">Order<span class="sr-only"> Chocolate Croissant</span></button>
+                </article>
+
+                <article class="product-card">
+                    <img src="images/cookies.jpg" alt="Chocolate Chip Cookie" width="736" height="1104" loading="lazy">
+                    <h3>Chocolate Chip Cookie</h3>
+                    <p>Soft cookie with chocolate chunks.</p>
+                    <p class="price">1,500 IQD</p>
+                    <button type="button" class="hero-button order-button" data-item="Chocolate Chip Cookie">Order<span class="sr-only"> Chocolate Chip Cookie</span></button>
+                </article>
+
+                <article class="product-card">
+                    <img src="images/bread.jpg" alt="Artisan Bread" width="600" height="524" loading="lazy">
+                    <h3>Artisan Bread</h3>
+                    <p>Freshly baked crusty loaf.</p>
+                    <p class="price">2,500 IQD</p>
+                    <button type="button" class="hero-button order-button" data-item="Artisan Bread">Order<span class="sr-only"> Artisan Bread</span></button>
+                </article>
+
+                <article class="product-card">
+                    <img src="images/pastries.jpg" alt="Assorted Pastries" width="600" height="400" loading="lazy">
+                    <h3>Assorted Pastries</h3>
+                    <p>A box of mixed mini pastries.</p>
+                    <p class="price">10,000 IQD</p>
+                    <button type="button" class="hero-button order-button" data-item="Assorted Pastries">Order<span class="sr-only"> Assorted Pastries</span></button>
+                </article>
+
+                <article class="product-card">
+                    <img src="images/display.jpg" alt="Party Sweets Tray" width="600" height="400" loading="lazy">
+                    <h3>Party Sweets Tray</h3>
+                    <p>A tray of sweets for gatherings.</p>
+                    <p class="price">25,000 IQD</p>
+                    <button type="button" class="hero-button order-button" data-item="Party Sweets Tray">Order<span class="sr-only"> Party Sweets Tray</span></button>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="order-section" id="order">
+            <div class="contact-form-container">
+                <h2>Your Order</h2>
+                <form id="order-form" novalidate>
+                    <label for="item">Item</label>
+                    <select id="item" name="item" required><option value="Chocolate Cake">Chocolate Cake</option><option value="Chocolate Croissant">Chocolate Croissant</option><option value="Chocolate Chip Cookie">Chocolate Chip Cookie</option><option value="Artisan Bread">Artisan Bread</option><option value="Assorted Pastries">Assorted Pastries</option><option value="Party Sweets Tray">Party Sweets Tray</option></select>
+                    <label for="quantity">Quantity</label>
+                    <input type="number" id="quantity" name="quantity" min="1" max="50" value="1" required>
+                    <label for="customer">Your Name</label>
+                    <input type="text" id="customer" name="customer" autocomplete="name" required>
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+                    <button type="submit" class="hero-button">Confirm Order</button>
+                    <p id="order-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Bakery &amp; Pastries - All Rights Reserved</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>
+

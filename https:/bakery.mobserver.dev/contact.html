@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us - Bakery &amp; Pastries</title>
+
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo"><img src="images/logo.svg" alt="Bakery and Pastries logo" width="40" height="40"><span>Bakery &amp; Pastries</span></a>
+
+            <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <!-- Contact Section -->
+    <main>
+
+        <section class="contact-section">
+
+            <div class="contact-info">
+
+                <p class="subtitle">GET IN TOUCH</p>
+
+                <h1>Contact Us</h1>
+
+                <p>
+                    We would love to hear from you!
+                    Contact us for more information.
+                </p>
+
+                <h3>Our Address</h3>
+                <p>Al Hillah, Babil, Iraq</p>
+
+                <h3>Phone Number</h3>
+                <p><a href="tel:+9647000000000">+964 700 000 0000</a></p>
+
+                <h3>Email</h3>
+                <p>bakery@example.com</p>
+
+            </div>
+
+            <div class="contact-form-container">
+
+                <h2>Send Us a Message</h2>
+
+                <form id="contact-form" novalidate>
+
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name"
+                           name="name" required>
+
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email"
+                           name="email" required>
+
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject"
+                           name="subject" required>
+
+                    <label for="message">Your Message</label>
+                    <textarea id="message"
+                              name="message"
+                              rows="5"
+                              required></textarea>
+
+                    <button type="submit" class="hero-button">
+                        Send Message
+                    </button>
+
+                    <p id="form-status" role="status" aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Bakery &amp; Pastries - All Rights Reserved</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>

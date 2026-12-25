@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Bakery and Pastries logo">
+  <rect width="64" height="64" rx="14" fill="#593522"/>
+  <path d="M10 38 Q10 18 32 18 Q54 18 54 38 Z" fill="#ead6bd"/>
+  <rect x="14" y="40" width="36" height="8" rx="3" fill="#ead6bd"/>
+  <path d="M24 26 L26 33 M32 24 L32 33 M40 26 L38 33" stroke="#593522" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
